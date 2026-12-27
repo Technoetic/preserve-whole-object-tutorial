@@ -1,0 +1,36 @@
+@font-face {
+  font-family: Departure;
+  src: url("../fonts/departure.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Mono;
+  src: url("../fonts/mono.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --paper: #f8f8f3;
+  --card: #fff;
+  --ink: #122941;
+  --navy: #10273f;
+  --muted: #536476;
+  --line: #d9dfdf;
+  --accent: #f35c24;
+  --rust: #b13b0a;
+  --sea: #086f84;
+  --faint: #ecf3f4;
+  --code: #10263c;
+  --good: #06604f;
+  --bad: #a3360a;
+  --sans: Departure, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --mono: Mono, "SFMono-Regular", Consolas, var(--sans);
+  --radius: 17px;
+  --edge: clamp(20px, 5vw, 76px);
+  --max: 1160px;
+  --shadow: 0 12px 25px -16px rgba(22,53,72,.24), 0 3px 6px rgba(22,53,72,.05);
+}

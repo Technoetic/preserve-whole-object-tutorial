@@ -1,0 +1,13 @@
+{
+  "name": "preserve-whole-object-tutorial",
+  "version": "1.0.0",
+  "description": "탑승권과 JavaScript로 배우는 객체 통째로 넘기기",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
